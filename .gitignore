@@ -1,0 +1,30 @@
+# Local agent/editor working data
+.agents/
+.codex-doc-review/
+
+# Local backups and generated output
+backups/
+output/
+tmp/
+
+# Environment files and local secrets
+.env
+.env.*
+*.local
+*.ini
+
+# Database exports can contain personal data and plaintext credentials.
+DB/db_careconnect*.sql
+*.sql.gz
+*.sql.zip
+
+# Runtime user uploads: prescriptions, health documents, photos, and proofs.
+PROJECT/Assets/File/
+
+# Common OS/editor noise
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+
