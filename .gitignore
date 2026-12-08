@@ -6,6 +6,7 @@
 backups/
 output/
 tmp/
+/DOC/
 
 # Environment files and local secrets
 .env
